@@ -1,5 +1,9 @@
 # Prof. Jing Wang · 学术研究导览
 
+**在线阅读 / Live website：[https://hedybi.github.io/prof-jing-wang-site/](https://hedybi.github.io/prof-jing-wang-site/)**
+
+[中文](https://hedybi.github.io/prof-jing-wang-site/?lang=zh) · [English](https://hedybi.github.io/prof-jing-wang-site/?lang=en) — 可直接打开和分享，无需下载或登录。Open and share directly; no download or sign-in required.
+
 独立中英学术导览，包含四个板块：理论树、理解基石、理论细节、相关活跃学者。
 
 An independent bilingual research companion with four sections: Theory map, Foundations, Research in detail, and Scholarly conversations.
@@ -17,9 +21,9 @@ This repository publishes only the public static frontend. Switch between Chines
 
 ## 发布 / Deployment
 
-GitHub 仓库设置 → Pages → Deploy from a branch → `main` → `/(root)`。根目录的 `index.html` 为入口；无需构建步骤，`.nojekyll` 保留静态文件发布方式。
+本站已启用 GitHub Pages：Deploy from a branch → `main` → `/(root)`。更新 `main` 中的网页文件后会自动重新发布。根目录的 `index.html` 为入口；无需构建步骤，`.nojekyll` 保留静态文件发布方式。
 
-In GitHub repository settings, choose Pages → Deploy from a branch → `main` → `/(root)`. The entry point is `index.html` at the repository root. No build step is required; `.nojekyll` keeps the site as static files.
+GitHub Pages is enabled with Deploy from a branch → `main` → `/(root)`. Updating the website files on `main` triggers publication. The entry point is `index.html` at the repository root. No build step is required; `.nojekyll` keeps the site as static files.
 
 ## 权利说明 / Rights
 
