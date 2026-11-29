@@ -16,7 +16,7 @@
   const P=new Map(D.papers.map(p=>[p.id,p]));
   const F=new Map(D.foundations.map(f=>[f.id,f]));
   const sourceLinks=()=>D.provenance.entries.filter(s=>s.url).map(s=>external(s.url,tr(s.label))).join('');
-  const sourceCards=()=>`<div class="source-cards">${D.provenance.entries.map(s=>`<article class="source-card"><h3>${s.url?external(s.url,tr(s.label)):esc(tr(s.label))}</h3><p>${esc(tr(s.role))}</p><p class="source-scope">${esc(tr(s.scope))}</p><small>${esc(tr(s.date))}</small>${s.links?`<div class="source-entry-links">${s.links.map(l=>`<a href="${l.href}">${esc(tr(l.label))}</a>`).join('')}</div>`:''}</article>`).join('')}</div>`;
+  const sourceCards=()=>`<div class="source-cards">${D.provenance.entries.map(s=>`<article class="source-card"><h3>${s.url?external(s.url,tr(s.label)):esc(tr(s.label))}</h3>${s.role?`<p>${esc(tr(s.role))}</p>`:''}${s.scope?`<p class="source-scope">${esc(tr(s.scope))}</p>`:''}${s.date?`<small>${esc(tr(s.date))}</small>`:''}${s.links?`<div class="source-entry-links">${s.links.map(l=>`<a href="${l.href}">${esc(tr(l.label))}</a>`).join('')}</div>`:''}</article>`).join('')}</div>`;
   const sourceOverview=()=>`<section id="sources" class="source-overview"><span class="eyebrow">SOURCES & EVIDENCE</span><h2>${esc(tr(D.provenance.title))}</h2><p>${esc(tr(D.provenance.intro))}</p>${sourceCards()}<p class="source-interpretation">${esc(tr(D.provenance.interpretation))}</p></section>`;
 
   const paperLinks=ids=>ids.map(id=>{const p=P.get(id);return `<a href="#details/${esc(id)}"><span>${esc(tr(p.year))}</span>${esc(p.title)}</a>`}).join('');
