@@ -19,6 +19,12 @@ This repository publishes only the public static frontend. Switch between Chines
 - 作者提供的 2026-11-26 发表记录用于书目核对，原始文件不公开。The author-supplied publication record is used for bibliographic reconciliation; its original file is not distributed.
 - 论文、DOI、理论原典和学者活动依据在对应条目旁提供；首页“资料来源与核查范围”说明用途、日期及访问限制。Paper-level and foundational sources remain linked beside their claims; the website includes a bilingual source overview with scope and dates.
 
+## 修订记录 / Revision
+
+2026-11-29：校准新制度主义、平台研究和中英术语；区分编码框架与解释资源，补清参考文献角色。已核读《中国季刊》2020/2021 论文全文，将其 PILES 分类与治理机制纳入理论树。各条目保留实际审读范围。
+
+29 November 2026: revised institutional and platform perspectives, bilingual concepts and citation roles. The complete China Quarterly article (2020/2021) now supports a governance bridge in the map, including PILES and the governing pendulum. Each entry retains its actual evidence scope.
+
 ## 发布 / Deployment
 
 本站已启用 GitHub Pages：Deploy from a branch → `main` → `/(root)`。更新 `main` 中的网页文件后会自动重新发布。根目录的 `index.html` 为入口；无需构建步骤，`.nojekyll` 保留静态文件发布方式。
